@@ -1,0 +1,52 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+}
+
+.show{
+    display: block;
+}
+
+.hide{
+    display: none;
+}
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header{
+    text-align: center;
+    background-color: #2C3E50;
+    color: #fff;
+    padding: 40px;
+}
+
+.header h5{
+    margin: 5px;
+}
+
+.left-side{
+    padding-top: 50px;
+}
+
+.right-side{
+    padding-top: 50px;
+}
+
+footer{
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #249FE5
+}
